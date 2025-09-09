@@ -1,4 +1,4 @@
-# Assignment 1: Docker Containers
+# Assignment 2: Docker Containers
 
 Two-service stack using Docker Compose:
 - **PostgreSQL** with seeded `trips(city, minutes, fare)`
@@ -9,3 +9,4 @@ Two-service stack using Docker Compose:
 make all
 # or:
 docker compose up --build
+
